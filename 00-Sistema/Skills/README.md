@@ -2,5 +2,9 @@
 
 Biblioteca de skills oficiais.
 
-Cada skill deve ter sua propria subpasta quando for adicionada.
+Skills incluidas:
+
+- `Plano-de-Negocio/`: materiais oficiais da skill Plano de Negocio.
+
+A skill local correspondente fica em `.claude/skills/plano-de-negocio/`.
 

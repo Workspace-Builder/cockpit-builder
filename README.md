@@ -5,6 +5,14 @@ Ambiente operacional duplicavel para comunidades Builder.
 Este repositorio nao e um app. Ele e uma estrutura de pastas, regras e memoria
 para organizar Sistema, Obra, Construtor, Apps e Memoria.
 
+## Skill incluida
+
+O template ja vem com a skill `plano-de-negocio` instalada em
+`.claude/skills/plano-de-negocio/` e documentada em
+`00-Sistema/Skills/Plano-de-Negocio/`.
+
+Ela cria os artefatos do usuario em `10-Obra/Plano-de-Negocio/`.
+
 ## Estrutura
 
 ```txt
